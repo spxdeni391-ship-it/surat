@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surat Untuk Kamu ❤️</title>
+<style>
+body {
+ margin:0;
+ min-height:100vh;
+ background:linear-gradient(135deg,#ffb6c9,#ffe4ec);
+ font-family:Arial;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ color:#a33c65;
+}
+.card {
+ background:white;
+ width:85%;
+ max-width:390px;
+ padding:25px;
+ border-radius:25px;
+ box-shadow:0 8px 30px #e98ba9;
+}
+.page {display:none;animation:show .6s}
+.page.active {display:block}
+.emoji {font-size:70px}
+h2 {color:#e75480}
+button {
+ background:#ff5795;
+ color:white;
+ border:0;
+ padding:13px 20px;
+ border-radius:25px;
+ margin:8px;
+ font-size:15px;
+}
+p {line-height:1.8}
+.letter {
+ background:#fff0f5;
+ padding:15px;
+ border-radius:15px;
+}
+@keyframes show {
+ from {opacity:0;transform:translateY(20px)}
+ to {opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+<div class="page active" id="p1">
+<div class="emoji">🧸💐</div>
+<h2>Haii Kamu ❤️</h2>
+<p>Ada sesuatu yang spesial buat kamu.</p>
+<button onclick="next(2)">Mulai buka 💌</button>
+</div>
+
+<div class="page" id="p2">
+<div class="emoji">💌</div>
+<h2>Surat Untukmu</h2>
+<p>Aku punya pesan kecil yang ingin aku sampaikan.</p>
+<button onclick="next(3)">Buka surat ❤️</button>
+</div>
+
+<div class="page" id="p3">
+<div class="emoji">🌷</div>
+<h2>Selamat Pagi Sayang</h2>
+<p>Semoga hari kamu menyenangkan. Jangan lupa sarapan dan jaga kesehatan yaa.</p>
+<button onclick="next(4)">Lanjut 👀</button>
+</div>
+
+<div class="page" id="p4">
+<div class="emoji">🥺❤️</div>
+<h2>Aku Mau Tanya</h2>
+<p>Hari ini kamu mau bahagia nggak?</p>
+<button onclick="next(5)">MAUUU ❤️</button>
+</div>
+
+<div class="page" id="p5">
+<div class="emoji">🙈</div>
+<h2>Tebak Siapa?</h2>
+<p>Ada seseorang yang berharap kamu selalu tersenyum setiap hari.</p>
+<button onclick="next(6)">Siapaa? 💗</button>
+</div>
+
+<div class="page" id="p6">
+<div class="emoji">💗</div>
+<h2>Jawabannya...</h2>
+<p>Orang yang membuat website kecil ini khusus untuk kamu hehe.</p>
+<button onclick="next(7)">Lanjut lagi 💌</button>
+</div>
+
+<div class="page" id="p7">
+<div class="emoji">🌹</div>
+<h2>Boleh Jujur?</h2>
+<p>Aku senang bisa kenal sama kamu. Semoga kita bisa berbagi lebih banyak cerita.</p>
+<button onclick="next(8)">Ada kejutan 🎁</button>
+</div>
+
+<div class="page" id="p8">
+<div class="emoji">🎁</div>
+<h2>Kejutan Terakhir</h2>
+<p>Siap membuka pesan rahasia?</p>
+<button onclick="next(9)">BUKA ❤️</button>
+</div>
+
+<div class="page" id="p9">
+<div class="emoji">💝</div>
+<h2>Untuk Kamu</h2>
+<div class="letter">
+<p>Selamat pagi orang spesial ❤️</p>
+<p>Terima kasih sudah hadir dalam cerita kecilku.</p>
+<p>Semoga setiap hari kamu dipenuhi kebahagiaan. Kalau ada hari yang berat, semoga kamu selalu punya alasan untuk tersenyum.</p>
+<p>Jangan lupa jaga diri baik-baik yaa.</p>
+<h3>With Love ❤️</h3>
+<p>Someone who made this just for you 🌷</p>
+</div>
+<button onclick="next(10)">Selesai 🥰</button>
+</div>
+
+<div class="page" id="p10">
+<div class="emoji">🥰💐</div>
+<h2>Terima Kasih ❤️</h2>
+<p>Makasih sudah membaca surat kecil ini.</p>
+<h1>❤️❤️❤️</h1>
+<button onclick="next(1)">Ulangi 🔄</button>
+</div>
+
+</div>
+
+<script>
+function next(n) {
+ document.querySelectorAll(".page").forEach(p=>{
+  p.classList.remove("active");
+ });
+ document.getElementById("p"+n).classList.add("active");
+}
+</script>
+
+</body>
+</html>
